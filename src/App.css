@@ -144,3 +144,57 @@ body {
 
 .footer { text-align: center; margin-top: 20px; }
 .footer a { color: #818cf8; text-decoration: none; }
+
+/* Tic Tac Toe session (5 rounds) */
+.round-badge {
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: #312e81;
+  color: #c7d2fe;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.history { width: 100%; max-width: 300px; }
+.history h3 {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  color: #94a3b8;
+  text-align: center;
+}
+.history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  font-size: 0.9rem;
+}
+.history-item.pending { color: #64748b; }
+.history-item.win { border-color: #22c55e; color: #86efac; }
+.history-item.loss { border-color: #ef4444; color: #fca5a5; }
+.history-item.draw { border-color: #eab308; color: #fde047; }
+.history-item.x-win { border-color: #38bdf8; color: #7dd3fc; }
+.history-item.o-win { border-color: #f472b6; color: #f9a8d4; }
+
+.session-summary {
+  width: 100%;
+  max-width: 300px;
+  padding: 16px;
+  text-align: center;
+  border-radius: 12px;
+  background: #0f172a;
+  border: 2px solid #6366f1;
+}
+.session-summary h3 { margin: 0 0 6px; }
+.session-summary p { margin: 4px 0; color: #cbd5e1; }
+.session-summary .session-result { font-size: 1.1rem; font-weight: 700; color: #fff; }

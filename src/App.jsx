@@ -18,7 +18,7 @@ export default function App() {
     <div className="app">
       <header className="header">
         <h1>🎮 Game Hub</h1>
-        <p>Built with React by Samridhi Kushwaha</p>
+        <p>GAMING - HUB </p>
       </header>
 
       <nav className="tabs">
