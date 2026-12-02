@@ -2,7 +2,8 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import useLocalStorage from "../hooks/useLocalStorage";
 
 const SIZE = 20;
-const SPEED = 130; // ms, kam = tez
+// const SPEED = 130; // ms, kam = tez
+const SPEED = 200; // ms, zyada = slow (kam = tez)
 const START = [
   { x: 10, y: 10 },
   { x: 9, y: 10 },
